@@ -1,3 +1,5 @@
-*.zip
-LinksNRV.com-main/
-linksnrv/
+node_modules
+.next
+.env
+.env.local
+.DS_Store

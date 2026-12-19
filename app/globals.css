@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-cream text-stone font-sans antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display font-extrabold uppercase tracking-wide;
+  }
+
+  h1 {
+    @apply text-5xl md:text-7xl leading-[0.95];
+  }
+
+  h2 {
+    @apply text-4xl md:text-5xl leading-none;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-copper ring-offset-2;
+  }
+}
+
+@layer components {
+  .wrap {
+    @apply max-w-wide mx-auto px-6 md:px-8;
+  }
+
+  .eyebrow {
+    @apply font-display font-semibold text-xs tracking-[0.25em] uppercase text-copper flex items-center gap-3;
+  }
+
+  .eyebrow::before {
+    content: '';
+    @apply block w-8 h-px bg-copper;
+  }
+
+  .label {
+    @apply font-display font-semibold text-[0.7rem] tracking-[0.2em] uppercase;
+  }
+
+  .btn {
+    @apply inline-block font-display font-bold text-xs tracking-[0.18em] uppercase px-7 py-4 border-2 transition-colors;
+  }
+
+  .btn-green {
+    @apply bg-forest border-leaf text-white hover:bg-leaf;
+  }
+
+  .btn-rust {
+    @apply bg-rust border-copper text-white hover:bg-copper;
+  }
+
+  .btn-ghost {
+    @apply border-white/25 text-white hover:border-copper hover:text-copper;
+  }
+
+  .btn-ghost-dark {
+    @apply border-ink/25 text-ink hover:border-rust hover:text-rust;
+  }
+
+  .hero-bg {
+    background: radial-gradient(ellipse at 30% 20%, #2a3a20 0%, #1c1613 55%),
+      #1c1613;
+  }
+
+  .dark-bg {
+    background: radial-gradient(ellipse at 90% 0%, #3a2416 0%, #1c1613 50%), #1c1613;
+  }
+}
