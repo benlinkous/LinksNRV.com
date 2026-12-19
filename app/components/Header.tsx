@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useState } from 'react'
 import Wordmark from './Wordmark'
+import LogoMark from './LogoMark'
 import { NAV } from '../content'
 
 export default function Header() {
@@ -13,10 +14,13 @@ export default function Header() {
   return (
     <header className="sticky top-0 z-50 bg-forest border-b-4 border-leaf">
       <div className="px-6 md:px-10 py-4 flex items-center justify-between">
-        <Link href="/" onClick={() => setOpen(false)}>
-          <Wordmark className="text-3xl block" />
-          <span className="block mt-1 text-[0.65rem] tracking-[0.2em] uppercase text-white/60">
-            New River Valley, Virginia
+        <Link href="/" onClick={() => setOpen(false)} className="flex items-center gap-3">
+          <LogoMark className="w-[3.45rem] h-9 shrink-0" />
+          <span>
+            <Wordmark className="text-3xl block" />
+            <span className="block mt-1 text-[0.65rem] tracking-[0.2em] uppercase text-white/60">
+              New River Valley, Virginia
+            </span>
           </span>
         </Link>
 
